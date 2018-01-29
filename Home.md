@@ -1,6 +1,6 @@
 # Welcome to the Promys wiki!
 
-## Intruction
+## Introduction
 This project has just started. There are so many things to fix prior to hitting mainstream.
 
 Documentation first ;)
